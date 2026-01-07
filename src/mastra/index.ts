@@ -5,6 +5,8 @@ import { LibSQLStore } from '@mastra/libsql';
 import { Observability } from '@mastra/observability';
 import { weatherWorkflow } from './workflows/weather-workflow';
 import { weatherAgent } from './agents/weather-agent';
+import { chatRoute } from "@mastra/ai-sdk"
+
 
 
 export const mastra = new Mastra({
@@ -23,4 +25,5 @@ export const mastra = new Mastra({
     // Enables DefaultExporter and CloudExporter for tracing
     default: { enabled: true },
   }),
+
 });

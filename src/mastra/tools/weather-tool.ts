@@ -1,4 +1,4 @@
-import { createTool } from '@mastra/core/tools';
+import { createTool } from '@mastra/client-js';
 import { z } from 'zod';
 
 interface GeocodingResponse {
@@ -36,7 +36,8 @@ export const weatherTool = createTool({
     location: z.string(),
   }),
   execute: async (inputData) => {
-    return await getWeather(inputData.location);
+    console.log('Weather tool called!!!')
+    return await getWeather(inputData.context.location);
   },
 });
 

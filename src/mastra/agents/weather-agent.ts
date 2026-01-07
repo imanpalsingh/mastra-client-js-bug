@@ -1,6 +1,5 @@
 import { Agent } from '@mastra/core/agent';
 import { Memory } from '@mastra/memory';
-import { weatherTool } from '../tools/weather-tool';
 
 export const weatherAgent = new Agent({
   id: 'weather-agent',
@@ -19,8 +18,6 @@ export const weatherAgent = new Agent({
 
       Use the weatherTool to fetch current weather data.
 `,
-  model: 'openai/gpt-4o',
-  tools: { weatherTool },
-
+  model: 'openai/gpt-5.2',
   memory: new Memory(),
 });
